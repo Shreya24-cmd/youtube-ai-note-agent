@@ -51,7 +51,7 @@ def generate_notes(api_key: str, transcript_text: str) -> str:
     {transcript_text}
     """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash",
         contents=prompt,
     )
     return response.text
